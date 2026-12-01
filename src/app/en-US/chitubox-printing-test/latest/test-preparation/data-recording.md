@@ -167,6 +167,7 @@
 
 > Note: Support parameters can be displayed on the visualized support parameter interface.
 >
+
 > <ImageContainer
 > 	src="/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/model-support_001.png"
 > 	width={300}

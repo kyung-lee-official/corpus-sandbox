@@ -18,9 +18,25 @@ Options explained:
 
 Drill holes in the model, typically used to allow resin to escape during printing.
 
+- Hole Mode: Choose between generating Penerating or Non-penetrating hole.
+- Edge Number: As number of edge increases, the shape of the hole will get close to a circle.
+- Φ: The diameter of the hole.
+- B: The maximum depth of the hole for non-penetrating holes.
+- C: The angle between the side wall of the hole and the bottom plane of the hole.
+- Rotate: The rotation angle of the hole.
+- Retain Plug: Whether to keep the excavated material as a separate part.
+- Angle of Drilling: Digging angle perpendicular to the screen or to the model.
+- Limited Depth B: Turning On/Off limiting hole depth as defined by B under Penetrating Model.
+
 ## Copy
 
-Copy allows you to create copies of the selected model, with designated number, spacing and layout.  In addition, you can use Z-axis copying with an adjustable protective frame to enable stacked printing.
+Copy allows you to create copies of the selected model and specify the quantity, spacing, and layout.
+
+- **Sum**: The total number of models duplicated from the selected model.
+- **Copy in Z direction**: When selected, models are duplicated along the Z-axis. Combined with an adjustable protective frame, this enables stacked printing.
+- **Model Spacing Only**: When selected, spacing is calculated based on the model only. When cleared, supports are included in the spacing calculation.
+- **Number**: The number of models in the duplicate array along the X and Y directions.
+- **Interval (mm)**: The spacing between models in the duplicate array.
 
 ## Mirror
 

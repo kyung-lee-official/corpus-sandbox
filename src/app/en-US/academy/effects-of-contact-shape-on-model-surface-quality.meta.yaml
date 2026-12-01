@@ -8,4 +8,4 @@
   policy: vision-captioning
 
 "public/images/docs/en-US/academy/effects-of-contact-shape-on-model-surface-quality/electric-sanding-pen.png":
-  policy: vision-captioning
+  policy: ignore

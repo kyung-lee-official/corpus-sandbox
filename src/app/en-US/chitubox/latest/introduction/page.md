@@ -15,6 +15,9 @@ Three layout options are available:
 - **Single-panel (merge to left)**
 
 The single-panel layout provides a larger workspace for viewing and editing models.
+
+In **Settings > Features**, you can switch graphics cards for computers with multiple GPUs.
+
 ### Slice Settings
 
 ## Supported File Formats

@@ -8,7 +8,7 @@
   policy: vision-captioning
 
 "public/images/docs/en-US/academy/the-factors-to-affect-the-print-speed-of-a-resin-3d-printer/material-combination.jpg":
-  policy: vision-captioning
+  policy: ignore
 
 "public/images/docs/en-US/academy/the-factors-to-affect-the-print-speed-of-a-resin-3d-printer/different-orientations.png":
-  policy: vision-captioning
+  policy: ignore

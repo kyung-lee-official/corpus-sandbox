@@ -1,5 +1,7 @@
 "public/images/docs/en-US/academy/a-brief-overview-of-thermal-stress-in-resin-3d-printing/basic-equations-of-thermal-elasticity.png":
-  policy: vision-captioning
+  policy: manual
+  description: |
+    A small parallelepiped with its edges parallel to the coordinate axes and dimensions dx, dy, and dz. The normal and shear stress components acting on its faces are also shown.
 
 "public/images/docs/en-US/academy/a-brief-overview-of-thermal-stress-in-resin-3d-printing/coefficient-of-thermal-expansion-of-materials.png":
-  policy: vision-captioning
+  policy: ignore

@@ -4,9 +4,15 @@ CHITUBOX offers various risk detection features to help you identify potential i
 
 ## Overhang Detection
 
-Overhang Detection is a feature that identifies areas of the model that may require support structures due to overhangs. It helps you to visualize where supports are needed in case auto support generation is not sufficient. Detected Overhangs are listed in the Parameters Panel and allow you to navigate camera through them automatically.  
+Overhang Detection is a feature that identifies areas of the model that may require support structures due to overhangs. It helps you to visualize where supports are needed in case auto support generation is not sufficient. Detected Overhangs are listed in the Parameters Panel and allow you to navigate camera through them automatically. 
+After adding supports to an overhang point, the list retains your current position, allowing you to continue working through the remaining points.
 
 Overhang detection offers three levels of accuracy: low, medium, and high. The higher the accuracy level, the more precise the detection results, but the longer the detection time.
+
+In addition, Overhang Detection provides the following features to help you manage and process detected points:
+
+- **Mark Overhang Points:** You can mark specific overhang points as processed. Marked points are automatically ignored when using Auto Support.
+- **Filter Overhang Points:** You can filter overhang points by their status, such as unprocessed or marked, making it easier to find the points that still need attention.
 
 ## Island Detection
 
