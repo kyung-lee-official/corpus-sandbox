@@ -1,0 +1,274 @@
+# CHITUBOX Pro FAQ
+
+	You can search contents on this page using CTRL + F.
+
+## Issues with the Windows Operating System
+
+	Please make sure you've installed all required environments.
+
+### MSVCR110.dll Missing
+
+"MSVCR110.dll Missing" means you are missing Visual C++ Redistributable Packages for Visual Studio 2012. Please download the required environments from here.
+
+### MSVCR120.dll Missing
+
+"MSVCR120.dll Missing" means you are missing Visual C++ Redistributable Packages for Visual Studio 2013. Please download the required environments from here.
+
+### MSVCR140.dll Missing
+
+"MSVCR140.dll Missing" means you are missing Visual C++ Redistributable Packages for Visual Studio 2015, 2017 and 2019. Please download the required environments from here.
+
+### Other System-Level Errors
+
+-   Error -1073741701
+
+-   Error -1073741515
+
+-   Error -1073740791
+
+-   Error -0xc000007b
+
+These errors might occur due to some corrupted or damaged operating system files.
+
+Please try the following methods:
+
+Method 1:
+Open cmd on your PC (By using Win + R and enter cmd) and enter following command:
+
+```shell
+DISM.exe /Online /Cleanup-image /Scanhealth
+```
+
+```shell
+DISM.exe /Online /Cleanup-image /Restorehealth
+```
+
+Method 2:
+Open cmd on your PC (by using Win + R and enter cmd) and enter following command:
+
+```shell
+sfc /scannow
+```
+
+If these methods do not solve the problem, you may need to download and reinstall your system from Microsoft's official website.
+
+-   
+    	Windows 11
+
+-   
+    	Windows 10
+
+### Windows Explorer Repeatedly Restarting
+
+If your Windows Explorer keep restart, please follow these steps to fix it:
+
+Press Ctrl + Shift + Esc to bring up your Windows Task Manager, right-click on Windows Explorer, and then click Restart.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq002.png)
+
+In your Task Manager, click File > Run new task, input `cmd`, check **Create this task with administrative privileges**, and then click **OK**.
+
+Enter:
+
+```shell
+regsvr32 /u "{CHITUBOX-Installation-Path}\CHITUBOX_Thumbnail.dll"
+```
+
+Note that you need to replace `{CHITUBOX-Installation-Path}` with your CHITUBOX's installation path, for example:
+
+```shell
+regsvr32 /u "C:\Program Files\CHITUBOXPro V1.0.1\CHITUBOX_Thumbnail.dll"
+```
+
+Hit Enter to run the command.
+
+	Your OpenGL version should not be lower than 2.0.
+
+### Conflicts with Fusion 360 or OpenGL error "Failed to create OpenGL context for format QSurfaceFormat"
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq001.png)
+
+Please open System Settings> About> Advanced System Settings and remove the environment variable `QT_OPENGL`.
+
+### This application failed to start because no Qt platform plugin could be initialized
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq006.png)
+
+Please open System Settings> About> Advanced System Settings and remove the two environment variables `QT_OPENGL` and `QT_PLUGIN_PATH`.
+
+### CHITUBOX Pro is Not Responding
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq008.png)
+
+It is very likely a software conflict issue. Please exit all running software one by one and look for any software that conflicts with CHITUBOX. This should resolve the issue in most cases. The following software might cause conflicts:
+
+-   Anti-virus software
+
+-   Tabtip (Touch Keyboard and Handwriting Panel in Windows Task Manager)
+
+-   PowerToys
+
+-   Google Drive
+
+## Plugin Issues
+
+### Longer Error -1
+
+1. Longer's control board process the resolution specially, we have confirmed the correct resolution to be x: 960, y: 1708. We have carefully checked and confirmed, so please don't change it.
+
+2. `Error code -1` is an internal error of the plug-in due to changing of the resolution.
+
+Download Longer plugin here.
+
+## File Issues
+
+### Thumbnail Abnormalities
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq004.png)
+
+Hold down Ctrl + Shift + Esc to open the Task Manager, click File > Run new task, enter `cmd`, check **Create this task with administrative privileges**, and then click **OK**.
+
+Enter:
+
+```shell
+regsvr32 /u "{CHITUBOX-Installation-Path}\CHITUBOX_Thumbnail.dll"
+```
+
+Note you need to replace `{CHITUBOX-Installation-Path}` with your CHITUBOX's installation path, for example:
+
+```shell
+regsvr32 /u "C:\Program Files\CHITUBOXPro V1.0.1\CHITUBOX_Thumbnail.dll"
+```
+
+Hit Enter to run it.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq004-1.png)
+
+Enter:
+
+```shell
+regsvr32 "{CHITUBOX-Installation-Path}\CHITUBOX_Thumbnail.dll"
+```
+
+Hit Enter to run it.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq004-2.png)
+
+**Disk Cleanup**
+
+Find your system disk (usually C drive), right-click to select properties, and click "Disk Cleanup".
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq004-3.png)
+
+Check "Thumbnails", then click "Clean up system files", and then click "OK".
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq004-4.png)
+
+Select "Delete Files".
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq004-5.png)
+
+**Restart Explorer**
+
+Open Task Manager by pressing `Ctrl + Shift + Esc` , right-click Windows Explorer, and then click Restart.
+
+### Rough Model Surface after Slicing
+
+The displayed surface quality of a sliced model may appear rough. This is because each voxel of the model is rendered after slicing, similarly to zooming into each pixel after of an image in Photoshop.
+
+As shown in the figure, the height of each cube is the layer height set in the slice setting. The length is the length of each pixel in the horizontal direction on the screen. The width is the width of each pixel in the vertical direction on the screen. Length, width, and height constitute the volume of the voxel. A voxel is the smallest unit that constitutes a print.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq005.png)
+
+	This voxel imaging is not visible upon the initial slice preview. You need to reload the .ctb file in CHITUBOX to view it.
+
+### Why are STL files scaled when imported into CHITUBOX?
+
+STL files do not contain specific unit information but use numerical records. Therefore, different software may use different units to read STL files. For example, 1 meter in Blender might equate to 1 millimeter in CHITUBOX. You need to test the scale relationship between your 3D modeling software and CHITUBOX before exporting files.
+
+## Other Issues
+
+You may encounter other issues caused by data corruption between versions in certain cases. You can try the following ways to resolve the issue:
+
+### Clear Cache
+
+1. Open the folder where CHITUBOX Pro stores the cache: C:\Users\Username\AppData\Local\CHITUBOX Pro.
+
+1. Close CHITUBOX Pro (**Make sure to close CHITUBOX Pro before proceeding**).
+
+1. Then back up the 📁*3995433653* folder inside the 📁*CHITUBOX Pro* by copying it to another location. After backing up, you can delete the entire 📁*CHITUBOX Pro* folder to clear the cache.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq-clearcache-en.png)
+
+Restart CHITUBOX Pro—a new 📁*CHITUBOX Pro*  folder will be automatically generated. If you need to save your slicing and support settings, it's best to upload them to the cloud before clearing the cache.
+
+	📁*3995433653* folder contains your machine settings, appearance preferences, shortcut configurations and etc. Backing up this folder helps retain your important configuration files. However, if the issue you're facing is due to a corrupted configuration file, restoring this folder may not resolve the problem.
+	Do not copy all the backed-up configuration files directly into the new 📁*CHITUBOX Pro* folder, as the issue may have been caused by one of these files.
+
+## USB Drive Issues
+
+Printers may fail to read certain USB drives sometimes. Usually this is because your printer's control board was designed to work with USB 2.0 with a capacity of 16GB or less. USB 3.0 uses a larger current, which can cause electrical interference with the control board. Your USB drive should meet the following requirements:
+
+-   FAT32 format
+
+-   USB 2.0
+
+-   ≤ 16GB
+
+-   Allocation unit size = 2048 bytes
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq009.png)
+
+## How to Join Our Affiliate
+
+1. Log in your account on www.chitubox.com.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq007-1.png)
+
+1. Edit your channel information and apply to be an affiliate.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq007-2.png)
+
+1. You can check more details on your affiliate center after being approved.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq007-3.png)
+
+1. You can enter the landing page link here to generate your customized link.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq007-4.png)
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-pro/1.x.x/faq007-5.png)
+
+## Clear and Rebuild Thumbnails
+If you need to clear and rebuild thumbnails, you can follow the steps below on your Windows system to clear and rebuild the thumbnail cache.
+
+**Disk Cleanup**
+
+Hold down Win + E to open File Explorer, right-click your system disk (usually C drive) and select Properties option, and then click Disk Cleanup.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-basic/2.x.x/FAQ-thumbnails-en001.png)
+
+Then check the Thumbnails option, click Clean up system files, click the OK button and finally click the Delete Files option.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-basic/2.x.x/FAQ-thumbnails-en002.png)
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-basic/1.x.x/faq004-5.png)
+
+**Use Command Prompt**
+
+1. Open the Start menu.
+2. Search for "Command Prompt", right-click on the result, and select "Run as administrator."
+3. Type the following command and press Enter to stop File Explorer: `taskkill /f /im explorer.exe`
+4. Type the following command and press Enter to delete all thumbnail database files without confirmation: `del /f /s /q /a %LocalAppData%\Microsoft\Windows\Explorer\thumbcache_*.db`
+5. Type the following command and press Enter to restart File Explorer, to restart File Explorer:`start explorer.exe`.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-basic/2.x.x/FAQ-thumbnails-en003.png)
+![](../../../../../public/images/docs/en-US/faq/chitubox-basic/2.x.x/FAQ-thumbnails-en004.png)
+
+After completing these steps, you should be able to browse files and folders with thumbnail previews displaying correctly. If the thumbnails still do not appear after trying the above methods, please check the following settings:
+
+1. Open File Explorer and click on the View tab.
+2. Click the Options button to open Folder Options and click on the View tab.
+3. Uncheck the option for **Always show icons, never thumbnails** and finally click Apply and then OK button.
+
+![](../../../../../public/images/docs/en-US/faq/chitubox-basic/2.x.x/FAQ-thumbnails-en005.png)

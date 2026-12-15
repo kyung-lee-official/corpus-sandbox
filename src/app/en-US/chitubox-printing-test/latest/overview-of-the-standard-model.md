@@ -2,33 +2,43 @@
 
 > Better model for more comprehensive tests, more convenient testing methods, more accurate parameters, and better printing results.
 
-## CHITUBOX TMA V1
+## CHITU Benchy Pro V1
 
-![](../../../../../public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/CHITUBOX_Basic_TMA_V1.png)
+![The Standard Test Model](../../../../../public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchypro.png)
 
-	Download CHITUBOX TMA V1
+	Download CHITU Benchy Pro V1
 
-	CHITUBOX TMA V1 is used to assist in testing the best print details
+	CHITU Benchy Pro V1 is designed to assist in testing key parameters such as optimal print detail, the feasibility of printing with extreme supports, layer transitions, and wall thickness.
 
-CHITUBOX TMA V1 includes the following components:
+CHITU Benchy Pro V1 includes the following components:
 
-![](../../../../../public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/tma-v1_002.png)
+![Add Printer](../../../../../public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchyprodrg.png)
 
 			01. Main Base Plate
 
-			02. Möbius Ring Evolution Model
+			02. Gradient Supports
 
-			03. Detailed Characterization Model
+			03. Gradient Features
 
-			04. Gadient Hole and Shaft
+			04. Gradient Thin-Wall Test
 
-			05. Gradient Boss
+			05. Inverted Cup Test
 
-			06. Gradient Groove
+			06. Overhang Staircase Test
 
-			07. LOGO Element
+			07. Fine Lattice Test
 
-			08. Model Edge Sealing
+			08. Möbius Ring
+
+			09. Fine Detail Test Model
+
+			10. Dual-Angle Material Test Model
+
+			11. Ball-Joint Cabin
+
+			12. Comprehensive Detail Test Model
+
+			13. Part Clearance Test
 
 			Serial number
 			Parameters
@@ -37,49 +47,79 @@ CHITUBOX TMA V1 includes the following components:
 
 			01
 			Main Base Plate
-			L (length) * W (width) = 51mm * 51mm
+			L (length) * W (width) = 80mm * 51mm
 
-				Assists in judging interlayer bonding capability
+				Assists in evaluating the printed model's resistance to deformation
 
 			02
-			Möbius Ring Evolution Model
+			Gradient Supports
 
-				Interval suspended slice layers:  0-4 layers (0.025mm-0.15mm layer thickness)
+				Three support sizes available in CHITUBOX: Heavy, Medium, and Light supports
 
-			Assist in judging the ability of interlayer bonding
+			Assists in determining the maximum support parameters required for successfully printing overhanging areas. The support coverage area corresponds to the Contact Point Spacing parameter in CHITUBOX
 
-			03
-			Detailed Characterization Model
-			Different types of detailed structures
+			03;03A
+			Gradient Features
+			03 – Holes and Recesses: Holes and recessed features arranged in two gradient patterns at 90° and 180°, with dimensions of 0.3 mm, 0.4 mm, 0.5 mm, 0.6 mm, 0.7 mm, 0.8 mm, 0.9 mm, and 1.0 mm. Includes progressively increasing overhang features to test the adhesion limits of unsupported structures on one side of the build plate. 03A – Fine Pins: An array of fine pins with diameters of 0.3 mm, 0.4 mm, 0.5 mm, 0.6 mm, 0.7 mm, 0.8 mm, 0.9 mm, and 1.0 mm
 
-				Assists in judging the printing effect of extreme detail structures
+				Assists in assessing exposure levels based on the print quality of recessed features, holes, and fine pins. Evaluates the resin's ability to maintain adhesion when printing progressively increasing one-sided overhang features
 
 			04
-			Gadient Hole and Shaft
-			Hole and shaft diameters: φ0.5, φ1, φ2, φ2.5
+			Gradient Thin-Wall Test
+			Thin plate structures with thicknesses of 0.3 mm, 0.4 mm, 0.5 mm, 0.6 mm, 0.7 mm, 0.8 mm, 0.9 mm, 1.0 mm, 1.2 mm, and 1.3 mm. Protective structures are included at the top of each plate
 
-				Assist in judging the printing effect of structural details such as holes, shafts, bosses, etc
+				Assists in evaluating the printability of thin plate structures. Assists in assessing exposure levels
 
 			05
-			Gradient Boss
+			Inverted Cup Test
 
-				Boss thicknesses: 0.1mm, 0.2mm, 0.3mm, 0.4mm, 0.5mm, 0.6mm, 0.7mm, 0.8mm.
+				Six inverted cup structures with progressively decreasing wall thicknesses.Protective structures are included in the upper cavity area
+
+            Evaluates the release force generated during the printing process with the current resin
 
 			06
-			Gradient Groove
+			Overhang Staircase Test
 
-				Groove sizes: 0.1mm, 0.2mm, 0.3mm, 0.4mm, 0.5mm, 0.6mm, 0.7mm, 0.8mm.
+				A series of bridging wall structures with spans of 1 mm, 2 mm, 3 mm, 4 mm, 5 mm, 6 mm, and 7 mm
+
+            Evaluates the resin's interlayer adhesion performance when printing bridging structures
 
 			07
-			LOGO Element
-			0.4mm cross-section width ring
+			Fine Lattice Test
+			An array of fine lattice structures with a strut thickness of 0.4 mm and a spacing of 0.4 mm
 
-				Assists in judging the printing effect of large cross-section gaps
+				Evaluates the printability of fine structures and bridging performance. Assists in assessing exposure levels
 
 			08
-			Model Edge Sealing
-			Design model edge sealing
-			/
+			Möbius Ring
+			A closed-loop Möbius ring with both ends connected to the build plate
+
+			Assists in evaluating interlayer adhesion
+
+			09
+			Fine Detail Test Model
+			Contains various types of fine detail structures
+			Assists in evaluating printing performance at the limits of fine detail reproduction
+
+			10
+			Dual-Angle Material Test Model
+			水平、45°石砖材质板
+			测试不同打印角度、层高对细节的影响；验证耗材细节水平；判断曝光程度
+
+			11
+			Ball-Joint Cabin
+			渐变的倾斜机翼结构包括：翼宽尺寸（5mm）、过渡壁厚（0.4mm、0.3mm、0.2mm）、倾角（45°、30°、15°）等元素；带正向直孔的半球结构
+			判断不同倾斜角度的打印效果；辅助判断不同壁厚的打印效果；辅助判断不同倾斜角状态时对应的层纹过渡效果；辅助判断表面层纹过渡效果；辅助判断垂直圆孔是否打印为正圆
+
+			12
+			Comprehensive Detail Test Model
+			多种应用模型
+			测试层高对细节的影响；验证耗材细节水平
+
+			13
+			Part Clearance Test
+			3mm直径易折桩；3mm、3.1mm、3.2mm、3.3mm孔
+			3mm桩(底部附带易断口)，可折断3mm桩插入测试孔，判断耗材收缩膨胀率，提供间隙参考
 
 ## CHITUBOX TMB V1
 

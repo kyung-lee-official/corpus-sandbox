@@ -32,6 +32,8 @@ You could choose whether to renew your license key automatically here.
 
 1. Enter your license key and click on the **Exchange** button to activate the license key and bind it to your computer. The effective period of the key starts from the day the key is activated.
 
+> **Note:** If you encounter the error message "An active auto-renewal subscription already exists under this account; redemption of auto-renewal keys is prohibited" when redeeming a license key, but have never purchased a subscription, it may be because your account still has an active complimentary CHITUBOX Dental subscription provided by the system. You can log in to the CHITUBOX website and check its status and expiration date under **My Subscription**. Once the complimentary Dental subscription expires, you can try redeeming your license key again.
+
 ## Device Management
 
 You could manage your devices bound to your license key here.
