@@ -1,6 +1,9 @@
 version: 1
 defaultPageLocale: en-US
 pageLocales:
+  - locale: en-US
+    paths:
+      - "src/app/en-US/**/*.md"
   - locale: zh-CN
     paths:
       - "src/app/zh-CN/**/*.md"
