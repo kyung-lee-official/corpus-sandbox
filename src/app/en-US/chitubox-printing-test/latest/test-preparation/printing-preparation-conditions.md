@@ -2,7 +2,7 @@
 
 ## Printing Environment
 
-1. The indoor temperature of the printing validation room should be consistently maintained between 18~28°C.
+1. The indoor temperature of the printing validation room should be consistently maintained between 20~28°C.
 1. The indoor ambient humidity should be controlled below 60%.
 1. The printer needs to be kept away from heat sources, water sources and vibration sources.
 1. Ensure regular air circulation in the room to minimize and avoid inhalation of resin fumes by personnel.
@@ -49,7 +49,7 @@ For selected printer products, measure and record light intensity values at fixe
 
 	For repeated parameter adjustments and layout tests of a single model, ensure the model is positioned consistently relative to the same printer. Refer to the example position below.
 
-![](../../../../../../public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/single-model_001.png)
+![](../../../../../../public/images/docs/en-US/chitubox-printing-test/2.x.x/test-preparation/single-model.png)
 
 	You can select the model to trigger the move button and click on the model to view and confirm its position relative to the platform.
 

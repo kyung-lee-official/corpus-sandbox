@@ -4,17 +4,11 @@
 "public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchyprodrg.png":
   policy: ignore
 
-"public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/CHITUBOX-Base_TMB_V1.png":
-  policy: ignore
+"public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchyprodrg02.jpg":
+  policy: vision-captioning
 
-"public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/tma-v2_002.png":
-  policy: ignore
+"public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchylite.png":
+  policy: vision-captioning
 
-"public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/tma-v2_003.png":
-  policy: ignore
-
-"public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/CHITUBOX-Seize_TMC_V1.png":
-  policy: ignore
-
-"public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/tma-v3_002.png":
-  policy: ignore
+"public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchylitedrg.png":
+  policy: vision-captioning

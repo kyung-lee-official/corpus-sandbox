@@ -122,15 +122,15 @@ CHITU Benchy Pro V1 模型主要包括以下内容：
 
 ![标准测试件](../../../../../public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchyprodrg02.jpg)
 
-## CHITU Benchy Lite v1
+## CHITU Benchy Lite V1
 
 ![标准轻量化测试件](../../../../../public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchylite.png)
 
 	下载 CHITU Benchy Lite v1 模型
 
-	CHITU Benchy Lite v1 为轻量化测试件，用于较快测试最佳打印细节、极限支撑打印可行性、层渐变、壁厚等相关参数。
+	CHITU Benchy Lite V1 为轻量化测试件，用于较快测试最佳打印细节、极限支撑打印可行性、层渐变、壁厚等相关参数。
 
-CHITU Benchy Lite v1 模型主要包括以下内容：
+CHITU Benchy Lite V1 模型主要包括以下内容：
 
 ![标准轻量化测试件](../../../../../public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchylitedrg.png)
 
@@ -164,7 +164,7 @@ CHITU Benchy Lite v1 模型主要包括以下内容：
 			02；02A
 			渐变特征
 
-				90度、180度两种渐变排列的孔洞和凹槽(0.3mm、0.4mm、0.5mm、0.6mm、0.7mm、0.8mm、0.9mm、1mm)；平台单侧悬垂粘连极限；（03A）排列的细桩(0.3mm、0.4mm、0.5mm、0.6mm、0.7mm、0.8mm、0.9mm、1mm)
+				90度、180度两种渐变排列的孔洞和凹槽(0.3mm、0.4mm、0.5mm、0.6mm、0.7mm、0.8mm、0.9mm、1mm)；平台单侧悬垂粘连极限；（02A）排列的细桩(0.3mm、0.4mm、0.5mm、0.6mm、0.7mm、0.8mm、0.9mm、1mm)
 
 			根据凹槽、孔和细桩的打印情况判定曝光程度；根据逐渐增大悬垂细节判定材料的单侧悬垂粘连能力
 

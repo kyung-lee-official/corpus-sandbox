@@ -9,7 +9,7 @@
 			Actual Record
 
 			Ambient Temperature
-			18-28℃
+			20-28℃
 
 			Ambient Humidity
 			≤60%

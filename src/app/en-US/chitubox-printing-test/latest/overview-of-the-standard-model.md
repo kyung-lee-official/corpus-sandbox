@@ -103,259 +103,88 @@ CHITU Benchy Pro V1 includes the following components:
 
 			10
 			Dual-Angle Material Test Model
-			水平、45°石砖材质板
-			测试不同打印角度、层高对细节的影响；验证耗材细节水平；判断曝光程度
+			Stone brick texture panels positioned horizontally and at a 45° angle
+			Tests the impact of different printing angles and layer heights on detail reproduction; verifies material detail levels; assesses exposure levels
 
 			11
 			Ball-Joint Cabin
-			渐变的倾斜机翼结构包括：翼宽尺寸（5mm）、过渡壁厚（0.4mm、0.3mm、0.2mm）、倾角（45°、30°、15°）等元素；带正向直孔的半球结构
-			判断不同倾斜角度的打印效果；辅助判断不同壁厚的打印效果；辅助判断不同倾斜角状态时对应的层纹过渡效果；辅助判断表面层纹过渡效果；辅助判断垂直圆孔是否打印为正圆
+			The gradually changing cantilevered wing structure includes elements such as: wing width (5mm), transition wall thickness (0.4mm, 0.3mm, 0.2mm), and cantilever angle (45°, 30°, 15°); and a hemispherical structure with positive straight holes
+			Evaluate print results at various inclination angles; assess print outcomes for different wall thicknesses; examine the transition of layer lines at various inclination angles; analyze the appearance of layer line transitions on surfaces; and verify whether vertical circular holes are printed as true circles
 
 			12
 			Comprehensive Detail Test Model
-			多种应用模型
-			测试层高对细节的影响；验证耗材细节水平
+			Multiple application models
+			Test the impact of layer height on detail; verify the level of detail achievable with the printing material
 
 			13
 			Part Clearance Test
-			3mm直径易折桩；3mm、3.1mm、3.2mm、3.3mm孔
-			3mm桩(底部附带易断口)，可折断3mm桩插入测试孔，判断耗材收缩膨胀率，提供间隙参考
+			3mm-diameter break-away pin; 3mm, 3.1mm, 3.2mm, and 3.3mm holes
+			3mm stake (with a breakable end at the bottom) can be broken off and inserted into the test hole to determine the shrinkage and expansion rate of consumables and provide a gap reference
 
-## CHITUBOX TMB V1
+**Note**: The dimensions of the inclined dual wings are shown in the figure below.
 
-![](../../../../../public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/CHITUBOX-Base_TMB_V1.png)
+![Standard Test Model](../../../../../public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchyprodrg02.jpg)
 
-	Download CHITUBOX TMB V1
+## CHITUBOX Benchy Lite V1
 
-	CHITUBOX TMB V1 is used to assist in testing the best printing details, extreme support printing feasibility, layer gradient, wall thickness, vertical hole position, and other related printing effects.
+![Standard lightweight test model](../../../../../public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchylite.png)
 
-The CHITUBOX TMB V1 model includes the following components:
+	Download CHITU Benchy Lite V1 model
 
-![](../../../../../public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/tma-v2_002.png)
+	CHITU Benchy Lite V1 is a lightweight test model for quickly testing parameters such as optimal print detail, the feasibility of extreme support printing, layer transitions, and wall thickness.
 
-			01. Main Base Plate
+The CHITU Benchy Lite V1 model mainly includes the following features:
 
-			02. Möbius Ring Evolution Model
+![Standard lightweight test model](../../../../../public/images/docs/en-US/chitubox-printing-test/2.x.x/overview-of-the-standard-model/chitubenchylitedrg.png)
 
-			03. Detailed Characterization Model
+			01. Main base plate
 
-			04. Gradient Hole and Shaft
+			02. Gradient features
 
-			05. Gradient Boss
+			03. Part clearance test
 
-			06. Gradient Groove
+			04. Gradient supports
 
-			07. Logo Element
+			05. Inverted cups
 
-			08. Model Edge Sealing
+			/
 
-			09. CHITUBOX Icon
+			/
 
-			10. Inclined Dual Wings
+			/
 
-			11. Spherical Cockpit
-
-			12. Gradient Supports
-
-			Serial number
+			No.
+			Element
 			Parameters
-			Parameter description
-			Effect description
+			Description
 
 			01
-			Main Base Plate
-			L (length) * W (width) = 51mm * 51mm
+			Main base plate
+			L (length) * W (width) = 37 mm * 37 mm
 
-				Assists in judging the deformation resistance of the printed model
+				Helps assess the deformation resistance of the printed model
 
-			02
-			Möbius Ring Evolution Model
+			02; 02A
+			Gradient features
 
-				Interval suspended slice layers: 0-4 layers (0.025mm-0.15mm layer thickness)
+				Holes and grooves arranged in a gradient at 90° and 180° (0.3 mm, 0.4 mm, 0.5 mm, 0.6 mm, 0.7 mm, 0.8 mm, 0.9 mm, 1 mm); one-sided overhang adhesion limit on the platform; thin pillars arranged in a gradient (02A) (0.3 mm, 0.4 mm, 0.5 mm, 0.6 mm, 0.7 mm, 0.8 mm, 0.9 mm, 1 mm)
 
-			Assists in judging interlayer bonding capability
+			Judge the exposure level from how the grooves, holes, and thin pillars print; judge the material's one-sided overhang adhesion capability from the progressively increasing overhang details
 
-			03
-			Detailed representation model
-			Various types of detailed structures
+			03; 03A
+			Part clearance test
+			3 mm diameter breakaway pin; 3 mm, 3.1 mm, 3.2 mm, 3.3 mm holes
 
-				Assists in judging the printing effect of extreme detail structures
-
-			04
-			Gradient Hole and Shaft
-			Hole and shaft diameters: φ0.5, φ1, φ2, φ2.5
-
-				Assists in judging the printing effect of holes, shafts, bosses, and other detailed structures
-
-			05
-			Gradient Boss
-
-				Boss thicknesses: 0.1mm, 0.2mm, 0.3mm, 0.4mm, 0.5mm, 0.6mm, 0.7mm, 0.8mm
-
-			06
-			Gradient Groove
-
-				Groove sizes: 0.1mm, 0.2mm, 0.3mm, 0.4mm, 0.5mm, 0.6mm, 0.7mm, 0.8mm
-
-			07
-			Logo Element
-			Logo marking, base of the spherical cockpit
-			/
-
-			08
-			Model Edge Sealing
-			Design model edge sealing
-
-				Not for print evaluation, does not fully seal around to avoid creating enclosed cavity structures
-
-			09
-			CHITUBOX Icon
-			Brand logo
-			/
-
-			10
-			Inclined Dual Wings
-
-				Gradient inclined wing structure includes: wing width (6mm), transitional wall thickness (0.4mm, 0.3mm, 0.2mm), inclination angles (45°, 30°, 15°)
-
-					Assists in judging the printing effect of different inclination angles; 
-
-					Assists in judging the printing effect of different wall thicknesses; 
-
-					Assists in judging the layer transition effect of different inclination angles
-
-			11
-			Spherical Cockpit
-			Hemispherical structure with a vertical straight hole
-
-					Assists in judging the surface layer transition effect; 
-
-					Assists in judging whether the vertical circular hole is printed as a perfect circle
-
-			12
-			Gradient Supports
-			CHITUBOX software: heavy, medium and fine supports
-
-				Assists in judging the extreme support parameters that ensure successful printing in suspended areas (coverage area corresponds to the contact point spacing parameters of the CHITUBOX software)
-
-**Remarks**: The specifications for the inclined dual wings are shown in the figure below.
-
-![](../../../../../public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/tma-v2_003.png)
-
-## CHITUBOX TMC V1
-
-![](../../../../../public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/CHITUBOX-Seize_TMC_V1.png)
-
-	Download CHITUBOX TMC V1
-
-	Parameter information for the CHITUBOX TMC V1 model is detailed around the corresponding model.
-
-![](../../../../../public/images/docs/en-US/chitubox-printing-test/1.x.x/test-preparation/tma-v3_002.png)
-
-			01. Main Base Plate
-
-			02. Uniform Lattice
-
-			03. Gradient Supports
-
-			04. Gradient Hole and Shaft Fit
-
-			05. Gradient Wall Thickness
-
-			06. Gradient Plane Inclination
-
-			07. Klein Bottle
-
-			08. Gradient Hole and Shaft
-
-			09. Gradient Inclined Cylinder
-
-			10. CHITUBOX Icon
-
-			11. Gradient Groove
-
-			12. Gradient Steps
-
-			Serial number
-			Parameters
-			Parameter description
-			Effect description
-
-			01
-			Main Base Plate
-			L (length) * W (width) = 51mm * 51mm
-
-				Assists in judging the deformation resistance of the printed model
-
-			02
-			Uniform Lattice
-			Hexagonal grid structure with circumscribed circle φ0.5
-
-				Press the lattice to assist in judging the deformation effect of the lattice mesh structure
-
-			03
-			Gradient Supports
-			CHITUBOX software: heavy, medium, fine supports
-
-				Assists in judging the extreme support parameters that ensure successful printing in suspended areas (coverage area corresponds to the contact point spacing parameters of the CHITUBOX software)
+				The bottom of the 3 mm pin has a break-off notch. Snap off the 3 mm pin and insert it into the test holes to judge the shrinkage and expansion rate of the resin and obtain a clearance reference
 
 			04
-			Gradient Hole and Shaft Fit
+			Gradient supports
+			CHITUBOX software's Heavy, Middle, and Light supports
 
-					Cylinder diameter: φ6; Hole radius deviation: +0.05mm, +0.025mm, 0, -0.025mm, -0.05mm
-
-			Assists in judging the optimal hole and shaft fit clearance
+				Helps determine the limit support parameters that still guarantee a successful print in overhanging areas (the covered areas correspond to the contact point spacing parameter in CHITUBOX)
 
 			05
-			Gradient Wall Thickness
-			Wall thicknesses: 0.5mm, 0.4mm, 0.3mm, 0.2mm
+			Inverted cups
+			6 inverted cups with progressively thinner walls, with a protective structure in the top space
 
-				Assists in judging the printing effect of different wall thickness structures
-
-			06
-			Gradient Wall Thickness
-
-				Wall thicknesses: 0.5mm, 0.4mm, 0.3mm, 0.2mm
-
-				Assists in judging the printing effect of different wall thickness structures
-
-			07
-			Klein Bottle
-			Continuous gradient curvature model
-
-			08
-			Gradient Hole and Shaft
-
-				Gradient hole and shaft sizes: φ0.025, φ0.5, φ1, φ3, φ5, φ10
-
-				Assists in judging the printability and dimensional accuracy of different types of hole and shaft structures
-
-			09
-			Gradient Inclined Cylinder
-
-				Gradient inclination angles: 0°, 15°, 30°, 45°
-
-					Assists in judging the layer transition effect of different cutting angles of curved structures; 
-
-					Assists in judging the sliding effect of the bottom valve structure during the transition of large and small cross-sections between layers
-
-			10
-			CHITUBOX Icon
-
-				CHITUBOX logo element, as a copyright marker
-
-			/
-
-			11
-			Gradient Groove
-
-				Groove sizes: 0.1mm, 0.2mm, 0.3mm, 0.4mm, 0.5mm, 0.6mm, 0.7mm, 0.8mm
-
-				Assists in judging the printing ability of holes, shafts, bosses, and other detailed structures
-
-			12
-			Gradient Steps
-
-				Gradient step structure: 1mm, 2mm, 3mm, 4mm, 5mm, 6mm, 7mm, 8mm
-
-				Assists in judging the printing effect of different cross-wall structures
+				Tests the release (peel) force of the current print setup
