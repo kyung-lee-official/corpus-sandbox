@@ -18,6 +18,8 @@ You could check your orders and get invoices here.
 
 ![](../../../../../public/images/docs/en-US/chitubox/1.x.x/orders-and-invoice.png)
 
+If an electronic invoice does not meet your needs, you can email support@chitubox.com to request a manually issued invoice. We recommend submitting your request within 6 months of purchase.
+
 ## Renewal Management
 
 You could choose whether to renew your license key automatically here.

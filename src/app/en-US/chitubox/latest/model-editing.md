@@ -175,6 +175,8 @@ The Label tool allows you to add text or image labels to your model, which can b
 
 The Combine Models feature allows you to merge multiple models into a single model after adding supports, and add an overall protective case for them.
 
+Combining models is irreversible.
+
 ## Align
 
 The Align feature allows you to align separated parts. You can also freely combine different parts according to actual printing needs.

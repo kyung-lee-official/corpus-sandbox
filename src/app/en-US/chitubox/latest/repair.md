@@ -2,6 +2,8 @@
 
 New modelers often make several common mistakes, including inverted normals (flipped faces), non-manifold edges, un-merged vertices, etc. As these issues can lead to printing failures, CHITUBOX offers repair tools to resolve them.
 
+	If the model is complex or contains many errors, the repair function may not be able to fix it completely. In this case, it is recommended to fix these issues in your modeling software before importing the model into CHITUBOX.
+
 ## Error Detection
 
 Error detection will help you locate issues like excess shell (pieces that are not connected to the main model, floating geometries, etc.), holes that making the model non-manifold, inverted normals.

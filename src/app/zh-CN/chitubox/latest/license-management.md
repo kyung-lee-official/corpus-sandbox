@@ -18,6 +18,8 @@
 
 ![](../../../../../public/images/docs/zh-CN/chitubox/latest/license-key/orders-and-invoice-ch.png)
 
+如电子发票无法满足需求，可发送邮件至 support@chitubox.com，申请手动开具发票。建议在购买后 6 个月内发起申请。
+
 ## 续费管理
 
 您可在此处管理自动续订的密钥。您无需再激活许可证密钥。只需登录您的账户，即可使用您所订阅方案（Advanced 或 Pro）中包含的功能。

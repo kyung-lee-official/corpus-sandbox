@@ -27,7 +27,9 @@ In **Settings > Features**, you can switch graphics cards for computers with mul
 | File Type                  | File Name Extensions | Description                                                               |
 | -------------------------- | -------------------- | ------------------------------------------------------------------------- |
 | CHITUBOX Project File 2023 | \*.ctp               | Contains more model info (position, rotation, etc., and larger file size) |
-| CHITUBOX Project File      | \*.chitubox          | Lagacy project file format, contains basic model data and support data    |
+| CHITUBOX Project File      | \*.chitubox          | Legacy project file format, contains basic model data and support data    |
+
+For project files larger than 2 GB, it is recommended to save them in the .ctp format to avoid issues with opening .chitubox files.
 
 ### Printable Sliced Files
 
